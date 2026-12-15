@@ -74,3 +74,4 @@ No, Intro uses a single playback engine, so recording is limited to one interfac
 Pro Tools, Avid, and the Avid logo are trademarks of Avid Technology, Inc. Windows is a trademark of Microsoft Corporation. This page is an independent release-notes summary and is not affiliated with or endorsed by Avid Technology.
 
 <!-- m:abdb13eac7 -->
+
